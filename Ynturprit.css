@@ -76,3 +76,13 @@ body {
 	color: rgb(255, 0, 0);
 	margin: 20px;
 }
+
+#credit-text {
+	display: block;
+	text-align: center;
+	margin: 10px auto;
+	font-size: 1em;
+	font-weight: bold;
+	color: rgb(0, 0, 0);
+	margin: 20px;
+}
