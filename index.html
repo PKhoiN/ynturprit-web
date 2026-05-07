@@ -3,22 +3,30 @@
 	<head>
 		<title>Ynturprit</title>
 		<meta name="google-site-verification" content="bB6XqQ0PgoBLl6GytE6qh6KmWuCOk14TX3nuw61xk5A" />
-		<link rel="stylesheet" href="Ynturprit.css">
+		<link rel="stylesheet" href="style.css">
 	</head>
 	<body>
-		<header id="title-header">
-			<p id="title-title">Ynturprit</p>
-		</header>
-		<input class="ipa-grapheme-input-output" id="ipa-grapheme-input" type="text" placeholder="aɪ pi eɪ">
-		<button class="ipa-grapheme-convert-button" onclick="convertIPAToGrapheme()">IPA to Grapheme</button>
-		<input class="ipa-grapheme-input-output" id="ipa-grapheme-output" type="text" placeholder="ghraphiemn">
-		<div id="ipa-map-style-list">
-			<button class="ipa-map-style-button" onclick="changeIPAMap(0)">IPA Map Ekssthrheem</button>
-			<button class="ipa-map-style-button" onclick="changeIPAMap(1)">IPA Map Reedabal</button>
+		<div style="text-align: center;">
+			<h1 id="title-title">Ynturprit</h1>
+			<p class="credit-text">Created by PKhoiN. Last updated in 10/12/2026</p>
+			<p class="credit-text">Source for the mapping: https://www.dyslexia-reading-well.com/44-phonemes-in-english.html</p>
 		</div>
-		<p id="current-ipa-map-style-text">Extreme</p>
-		<p id="credit-text">Created by PKhoiN</p>
-		<script src="Ynturprit.js"></script>
+		<input class="ipa-grapheme-input-output" id="ipa-input" type="text" placeholder="aɪ pi eɪ">
+		<div class="map-style-list">
+			<button class="ipa-grapheme-convert-button" onclick="convertIPAToGrapheme()">IPA to Grapheme ↓</button>
+			<button class="ipa-grapheme-convert-button" onclick="convertGraphemeToIPA()">↑ Grapheme to IPA</button>
+		</div>
+		<input class="ipa-grapheme-input-output" id="grapheme-input" type="text" placeholder="ghraphiemn">
+		<div class="map-style-list">
+			<button class="map-style-button active" id="map-style-extreme-button" onclick="changeIPAMap(0)">IPA Map Ekssthrheem</button>
+			<button class="map-style-button" id="map-style-readable-button" onclick="changeIPAMap(1)">IPA Map Reedabal</button>
+		</div>
+		<label id="map-favor-long-label">
+			<input type="checkbox" id="map-favor-long-checkbox">
+			Favor Long Maps
+		</label>
+		<div id="changes-history-container"></div>
+		<script src="script.js"></script>
 	</body>
 </html>
 <!--Created by PKhoiN-->
